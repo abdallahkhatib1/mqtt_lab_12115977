@@ -1,0 +1,9 @@
+=== PUBLISHER LOG ===
+[PUBLISH] 12115977 Temperature: 25.67
+[PUBLISH] 12115977 Temperature: 25.57
+[PUBLISH] 12115977 Temperature: 24.15
+
+=== SUBSCRIBER LOG ===
+[RECEIVED] Topic: sensors/temperature | Message: 12115977 Temperature: 25.67
+[RECEIVED] Topic: sensors/temperature | Message: 12115977 Temperature: 25.57
+[RECEIVED] Topic: sensors/temperature | Message: 12115977 Temperature: 24.15

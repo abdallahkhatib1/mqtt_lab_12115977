@@ -1,0 +1,7 @@
+[PUBLISH PEOPLE] 12115977 People count: 5
+[PUBLISH PEOPLE] 12115977 People count: 12
+[PUBLISH PEOPLE] 12115977 People count: 0
+
+[PEOPLE RECEIVED] Topic: sensors/people_count | Message: 12115977 People count: 5
+[PEOPLE RECEIVED] Topic: sensors/people_count | Message: 12115977 People count: 12
+[PEOPLE RECEIVED] Topic: sensors/people_count | Message: 12115977 People count: 0

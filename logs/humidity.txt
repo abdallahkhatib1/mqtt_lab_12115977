@@ -1,0 +1,7 @@
+[PUBLISH HUMIDITY] 12115977 Humidity: 51.82
+[PUBLISH HUMIDITY] 12115977 Humidity: 37.18
+[PUBLISH HUMIDITY] 12115977 Humidity: 50.27
+
+[HUMIDITY RECEIVED] Topic: sensors/humidity | Message: 12115977 Humidity: 51.82
+[HUMIDITY RECEIVED] Topic: sensors/humidity | Message: 12115977 Humidity: 37.18
+[HUMIDITY RECEIVED] Topic: sensors/humidity | Message: 12115977 Humidity: 50.27
